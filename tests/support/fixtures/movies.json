@@ -1,0 +1,82 @@
+{
+  "create": {
+    "title": "Guerra Mundial Z",
+    "overview": "Um ex-investigador da ONU precisa viajar pelo mundo em busca da origem de uma epidemia zumbi que ameaça acabar com a humanidade.",
+    "company": "Paramount Pictures",
+    "release_year": 2013,
+    "featured": false,
+    "cover": "/images/guerra_mundial_z.png"
+  },
+  "madrugada_dos_mortos": {
+    "title": "Madrugada dos Mortos",
+    "overview": "Após uma epidemia zumbi, um grupo de sobreviventes se refugia em um shopping center tentando escapar do caos lá fora.",
+    "company": "Universal Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "/images/madrugada_dos_mortos.png"
+  },
+  "exterminio": {
+    "title": "Extermínio",
+    "overview": "Um vírus mortal se espalha rapidamente em Londres, transformando as pessoas em criaturas furiosas e sedentas por sangue.",
+    "company": "Fox Searchlight Pictures",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "/images/exterminio.png"
+  },
+  "resident_evil_o_hospede_maldito": {
+    "title": "Resident Evil: O Hóspede Maldito",
+    "overview": "Após um experimento em um laboratório da Umbrella Corporation sair do controle, um grupo luta para sobreviver dentro de um complexo tomado por zumbis.",
+    "company": "Screen Gems",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "/images/resident_evil_o_hospede_maldito.png"
+  },
+  "zumbilandia": {
+    "title": "Zumbilândia",
+    "overview": "Em um mundo dominado por zumbis, quatro sobreviventes improváveis se unem para enfrentar o apocalipse com humor e inteligência.",
+    "company": "Columbia Pictures",
+    "release_year": 2009,
+    "featured": false,
+    "cover": "/images/zumbilandia.png"
+  },
+  "a_noite_dos_mortos_vivos": {
+    "title": "A Noite dos Mortos-Vivos",
+    "overview": "Um grupo de pessoas tenta sobreviver em uma casa isolada enquanto hordas de mortos-vivos cercam o local. Um clássico que definiu o gênero.",
+    "company": "Continental Distributing",
+    "release_year": 1968,
+    "featured": false,
+    "cover": "/images/a_noite_dos_mortos_vivos.png"
+  },
+  "meu_namorado_e_um_zumbi": {
+    "title": "Meu Namorado é um Zumbi",
+    "overview": "Um zumbi começa a recuperar sua humanidade depois de se apaixonar por uma jovem sobrevivente, mudando o destino dos dois mundos.",
+    "company": "Summit Entertainment",
+    "release_year": 2013,
+    "featured": false,
+    "cover": "/images/meu_namorado_e_um_zumbi.png"
+  },
+  "invasao_zumbi": {
+    "title": "Invasão Zumbi",
+    "overview": "Durante uma viagem de trem para Busan, os passageiros precisam lutar por suas vidas quando um surto zumbi se espalha pela Coreia do Sul.",
+    "company": "Next Entertainment World",
+    "release_year": 2016,
+    "featured": false,
+    "cover": "/images/invasao_zumbi.png"
+  },
+  "planeta_terror": {
+    "title": "Planeta Terror",
+    "overview": "Após um experimento militar fracassar, uma cidade do Texas é tomada por zumbis mutantes, e um grupo de sobreviventes tenta escapar.",
+    "company": "Dimension Films",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/planeta_terror.png"
+  },
+  "a_volta_dos_mortos_vivos": {
+    "title": "A Volta dos Mortos-Vivos",
+    "overview": "Dois funcionários de um armazém acidentalmente liberam um gás que faz os mortos voltarem à vida, provocando um caos zumbi.",
+    "company": "Orion Pictures",
+    "release_year": 1985,
+    "featured": false,
+    "cover": "/images/a_volta_dos_mortos_vivos.png"
+  }
+}
